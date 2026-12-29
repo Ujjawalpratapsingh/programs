@@ -21,7 +21,7 @@ int main(void) {
     scanf("%d",&n);
     int digit=digits(n);
     for (int i=0;i<n;i++){
-        if (i==armstrong(i,&n)){
+        if (i==armstrong(i,&digit)){
             printf("%d ",i);
         }
     }
