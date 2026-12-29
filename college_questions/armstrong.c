@@ -25,7 +25,5 @@ int main(void) {
             printf("%d ",i);
         }
     }
-    // int sum;
-
     return 0;
 }
